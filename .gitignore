@@ -1,0 +1,29 @@
+# Rådata
+LARGE/
+
+# Säkerhetskopior
+backup/
+
+# Pythonmiljöer
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Systemfiler (Windows och Mac)
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Lokala VS Code-inställningar
+.vscode/
+
+# Lösenord och känsliga uppgifter
+.env
+.streamlit/secrets.toml
+
+# Läsardata – undantas tills licensvillkoren kontrollerats
+artifacts/readers.parquet
